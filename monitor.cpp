@@ -49,7 +49,7 @@ int main() {
         }
     });
 
-    // Основной поток выполняет роль потребителя.
+    
     for (int i = 0; i < event_count; ++i) {
         monitor.consume();
     }
